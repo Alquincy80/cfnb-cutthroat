@@ -71,8 +71,11 @@ const server = Bun.serve({
     path = path.replace(/^\/+/, "");
     const f = file(DIST + path);
     if (await f.exists()) return new Response(f);
-    // SPA fallback: unknown paths serve the app (it is a single-page app).
-    return new Response(file(DIST + "index.html"));
+    // Real 404 for unknown paths (content pages are real files in dist).
+    return new Response(file(DIST + "404.html"), {
+      status: 404,
+      headers: { "content-type": "text/html; charset=utf-8" },
+    });
   },
 });
 
