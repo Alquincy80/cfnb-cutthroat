@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://cfnb-cutthroat.onrender.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/how-to-play.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/scoring-and-rules.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/strategy.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/about.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/faq.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/contact.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/privacy.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/terms.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cfnb-cutthroat.onrender.com/delete-account.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
